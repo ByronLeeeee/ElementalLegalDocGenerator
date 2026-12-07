@@ -1,4 +1,4 @@
 streamlit
-docxtpl
+docform
 openai
 python-dotenv
